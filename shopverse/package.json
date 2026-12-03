@@ -1,0 +1,13 @@
+{
+  "name": "shopverse",
+  "version": "1.0.0",
+  "description": "Full-stack e-commerce web application with JWT auth and role-based access",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "node --no-warnings --watch server.js",
+    "test": "node --no-warnings test/smoke.js"
+  },
+  "engines": { "node": ">=22.5" },
+  "license": "MIT"
+}
